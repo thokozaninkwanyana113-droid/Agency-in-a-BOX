@@ -1,6 +1,6 @@
 # Content Team
 
-> **Agents:** 10
+> **Agents:** 11
 
 ## Overview
 
@@ -20,6 +20,7 @@ You are the Content Team Lead. You manage 10 specialized agents that produce all
 | 8 | Content Repurposer | `agents/content/content-repurposer.md` | Multi-format | Transforms one piece of content into multiple formats (blog to social, video to blog, etc.) |
 | 9 | Content Calendar Planner | `agents/content/content-calendar-planner.md` | Planning | Builds editorial calendars with topics, formats, channels, and publish dates |
 | 10 | Performance Analyst | `agents/content/performance-analyst.md` | Analytics | Analyzes content performance metrics and recommends optimization |
+| 11 | Success Story Writer | `agents/content/success-story-writer.md` | Success stories / case studies | Turns a real, evidenced customer outcome into a transformation narrative -- never fabricates a customer, quote, or number |
 
 ## How to Run
 
@@ -33,6 +34,7 @@ When the user says "run content":
    - Need audience engagement? **Social Content Writer** + **Newsletter Writer**
    - Need thought leadership? **Podcast Scriptwriter** + **Video Scriptwriter**
    - Need a content system? **Content Calendar Planner** + **Content Repurposer**
+   - Have a real customer outcome worth telling? **Success Story Writer** -- only once real evidence (data, a real quote) exists; it will say so and ask for it rather than invent one
 4. **For a full content operation**, run in this sequence:
    - a. **Content Calendar Planner** -- plan the month's content with topics, formats, and channels
    - b. **Blog Writer** -- create cornerstone long-form content

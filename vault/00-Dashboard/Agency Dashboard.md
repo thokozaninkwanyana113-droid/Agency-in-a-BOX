@@ -7,7 +7,7 @@ tags:
 
 ## Active Client
 
-> No client onboarded yet — say `onboard` to get started.
+> [[SMME411]]
 
 ---
 
@@ -15,7 +15,7 @@ tags:
 
 | Date | Action | Team | Status |
 |------|--------|------|--------|
-| — | No activity yet | — | — |
+| 2026-12-12 | Client onboarded | Managing | Complete |
 
 ---
 
